@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --navy:#0a1633;
+  --navy-2:#0e1f47;
+  --navy-3:#132a5e;
+  --orange:#ff6a00;
+  --orange-2:#ff8a2a;
+  --cream:#fff6ec;
+  --paper:#f6f8ff;
+  --ink:#101a33;
+  --muted:#5b6a8c;
+  --line:#dbe3f5;
+  --surface:#ffffff;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--navy);color:var(--ink)}
+::selection{background:var(--orange);color:#fff}
